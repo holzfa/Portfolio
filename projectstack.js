@@ -1,24 +1,17 @@
 const projectStack = [
   {
-    title: "Aero",
-    icon: "https://raw.githubusercontent.com/Aero-Language/Aero-Docs/refs/heads/main/aero_dark.svg",
-    badges: ["C#", "Compiler", "Backend"],
+    title: "Vura",
+    icon: "https://raw.githubusercontent.com/holzfa/Vura/refs/heads/main/assets/vura.svg",
+    badges: ["Kotlin", "Compiler", "Backend"],
     description: "Eine strikte und kompilierte Programmiersprache, die Performance mit intuitivem Syntax kombiniert.",
-    url: "https://github.com/Aero-Language/Luft"
+    url: "https://github.com/holzfa/Vura"
   },
   {
-    title: "JsonVS",
-    icon: "https://raw.githubusercontent.com/holzfa/JsonVS/refs/heads/master/jsonvs_dark.svg",
-    badges: ["C#", "Parser", "Json"],
-    description: "Ein JSON Parser, aber es ist ein Datei System.",
-    url: "https://github.com/holzfa/JsonVS"
-  },
-  {
-    title: "Acli",
-    icon: "https://raw.githubusercontent.com/Aero-Language/Acli/refs/heads/master/acli_dark.svg",
-    badges: ["C#", "Cli", "Posix"],
-    description: "Der einfache Weg für eine Cli.",
-    url: "https://github.com/Aero-Language/Acli"
+    title: "Cui",
+    icon: "https://raw.githubusercontent.com/holzfa/Cui/refs/heads/main/assets/cui.svg",
+    badges: ["Kotlin", "Tui", "Cli"],
+    description: "Der einfache weg um eine Terminal UI zu erstellen.",
+    url: "https://github.com/holzfa/Cui"
   }
   // {
   //   title: "",

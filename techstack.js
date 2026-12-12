@@ -2,7 +2,7 @@ const techStack = [
   { title: "Git", subtitle: "Versionen Kontrolle", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg", bg: "#451a03" },
   { title: "Figma", subtitle: "Design Werkzeug", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg", bg: "#1e3a29" },
   { title: "C#", subtitle: "Native Windows Programme", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg", bg: "#3d294a" },
-  { title: "Kotlin", subtitle: "Java aber Besser", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg", bg: "#371840" },
+  { title: "Kotlin", subtitle: "Java, aber Besser", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg", bg: "#371840" },
   { title: "Linux", subtitle: "Arch & Fedora", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg", bg: "#1c2052" },
   { title: "Rider", subtitle: "DotNet Entwicklung", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rider/rider-original.svg", bg: "#8a6213" },
   { title: "IntelliJ IDEA", subtitle: "Kotlin Entwicklung", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg", bg: "#6b1230" },
