@@ -8,6 +8,10 @@ if (!USERNAME) {
   process.exit(1);
 }
 
+function cap(word) {
+    return word.charAt(0).toUpperCase() + word.slice(1)
+}
+
 async function run() {
   const headers = {
     Accept: 'application/vnd.github+json',
@@ -31,15 +35,26 @@ async function run() {
 
   const results = await Promise.all(
     repos.map(async (repo) => {
-        console.log(repo)
       const iconUrl = `https://raw.githubusercontent.com/${USERNAME}/${repo.name}/${repo.default_branch}/assets/icon.svg`;
-      const iconRes = await fetch(iconUrl, { method: 'HEAD' });
-
+      let icon ok = false
+      try { 
+        (await fetch(iconUrl, { method: 'HEAD' })).ok;
+      } catch { }
+      
+      const tags = repo.topics || []).map((t) => {
+        return t.split("-").map(cap).join(" ")
+      })
+  
       return {
         name: repo.name,
+        icon: iconRes.ok ? iconUrl : null,
         description: repo.description || '',
         url: repo.html_url,
-        icon: iconRes.ok ? iconUrl : null,
+        license_name: repo.license?.name ?? null,
+        license_url: if (repo.license != null) { `https://choosealicense.com/licenses/${repo.license.spdx_id.toLowerCase()}` } else { null },
+        lang: repo.language,
+        tags: tags,
+        page: repo.homepage,
       };
     })
   );
