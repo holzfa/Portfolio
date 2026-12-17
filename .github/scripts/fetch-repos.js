@@ -41,7 +41,7 @@ async function run() {
         iconOk = (await fetch(iconUrl, { method: 'HEAD' })).ok;
       } catch { }
       
-      const tags = repo.topics || []).map((t) => {
+      const tags = (repo.topics || []).map((t) => {
         return t.split("-").map(cap).join(" ")
       })
   
