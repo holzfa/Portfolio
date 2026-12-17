@@ -31,6 +31,7 @@ async function run() {
 
   const results = await Promise.all(
     repos.map(async (repo) => {
+        console.log(repo)
       const iconUrl = `https://raw.githubusercontent.com/${USERNAME}/${repo.name}/${repo.default_branch}/assets/icon.svg`;
       const iconRes = await fetch(iconUrl, { method: 'HEAD' });
 
