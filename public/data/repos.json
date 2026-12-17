@@ -1,44 +1,68 @@
 [
   {
-    "name": "Portfolio",
-    "description": "",
-    "url": "https://github.com/holzfa/Portfolio",
-    "icon": null
-  },
-  {
     "name": "Bloom",
+    "icon": null,
     "description": "The official compiler for the Vura programming language.",
     "url": "https://github.com/holzfa/Bloom",
-    "icon": null
+    "license_name": "The Unlicense",
+    "license_url": "https://choosealicense.com/licenses/unlicense",
+    "lang": "Kotlin",
+    "tags": [
+      "Compiler",
+      "Kotlin",
+      "Programming Language",
+      "Project",
+      "Vura"
+    ],
+    "page": "https://holzfa.github.io/Klar-Docs/"
   },
   {
     "name": "Cui",
+    "icon": null,
     "description": "The official console ui for the bloom compiler",
     "url": "https://github.com/holzfa/Cui",
-    "icon": null
+    "license_name": null,
+    "license_url": null,
+    "lang": "Kotlin",
+    "tags": [],
+    "page": ""
   },
   {
     "name": "Animetail",
+    "icon": null,
     "description": "Official fork of Aniyomi",
     "url": "https://github.com/holzfa/Animetail",
-    "icon": null
+    "license_name": "Apache License 2.0",
+    "license_url": "https://choosealicense.com/licenses/apache-2.0",
+    "lang": null,
+    "tags": [],
+    "page": "https://aniyomi.org"
   },
   {
     "name": "Vura-Intellij",
+    "icon": null,
     "description": "The official IntelIj plugin for the Vura language.",
     "url": "https://github.com/holzfa/Vura-Intellij",
-    "icon": null
+    "license_name": "The Unlicense",
+    "license_url": "https://choosealicense.com/licenses/unlicense",
+    "lang": "Kotlin",
+    "tags": [],
+    "page": null
   },
   {
     "name": "Vura",
+    "icon": null,
     "description": "The official repo for the Vura programming language with examples.",
     "url": "https://github.com/holzfa/Vura",
-    "icon": null
-  },
-  {
-    "name": "Vura-Docs",
-    "description": "The official documentation for the Vura programming language.",
-    "url": "https://github.com/holzfa/Vura-Docs",
-    "icon": null
+    "license_name": "The Unlicense",
+    "license_url": "https://choosealicense.com/licenses/unlicense",
+    "lang": null,
+    "tags": [
+      "Examples",
+      "Programming Language",
+      "Project",
+      "Vura"
+    ],
+    "page": "https://holzfa.github.io/Vura-Docs/"
   }
 ]
