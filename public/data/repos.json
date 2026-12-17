@@ -1,7 +1,18 @@
 [
   {
+    "name": "Cui",
+    "icon": "https://raw.githubusercontent.com/holzfa/Cui/main/assets/icon.svg",
+    "description": "The official console ui for the bloom compiler",
+    "url": "https://github.com/holzfa/Cui",
+    "license_name": null,
+    "license_url": null,
+    "lang": "Kotlin",
+    "tags": [],
+    "page": ""
+  },
+  {
     "name": "Bloom",
-    "icon": null,
+    "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
     "description": "The official compiler for the Vura programming language.",
     "url": "https://github.com/holzfa/Bloom",
     "license_name": "The Unlicense",
@@ -17,15 +28,20 @@
     "page": "https://holzfa.github.io/Klar-Docs/"
   },
   {
-    "name": "Cui",
-    "icon": null,
-    "description": "The official console ui for the bloom compiler",
-    "url": "https://github.com/holzfa/Cui",
-    "license_name": null,
-    "license_url": null,
-    "lang": "Kotlin",
-    "tags": [],
-    "page": ""
+    "name": "Vura",
+    "icon": "https://raw.githubusercontent.com/holzfa/Vura/main/assets/icon.svg",
+    "description": "The official repo for the Vura programming language with examples.",
+    "url": "https://github.com/holzfa/Vura",
+    "license_name": "The Unlicense",
+    "license_url": "https://choosealicense.com/licenses/unlicense",
+    "lang": null,
+    "tags": [
+      "Examples",
+      "Programming Language",
+      "Project",
+      "Vura"
+    ],
+    "page": "https://holzfa.github.io/Vura-Docs/"
   },
   {
     "name": "Animetail",
@@ -48,21 +64,5 @@
     "lang": "Kotlin",
     "tags": [],
     "page": null
-  },
-  {
-    "name": "Vura",
-    "icon": null,
-    "description": "The official repo for the Vura programming language with examples.",
-    "url": "https://github.com/holzfa/Vura",
-    "license_name": "The Unlicense",
-    "license_url": "https://choosealicense.com/licenses/unlicense",
-    "lang": null,
-    "tags": [
-      "Examples",
-      "Programming Language",
-      "Project",
-      "Vura"
-    ],
-    "page": "https://holzfa.github.io/Vura-Docs/"
   }
 ]
