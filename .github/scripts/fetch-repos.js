@@ -36,9 +36,9 @@ async function run() {
   const results = await Promise.all(
     repos.map(async (repo) => {
       const iconUrl = `https://raw.githubusercontent.com/${USERNAME}/${repo.name}/${repo.default_branch}/assets/icon.svg`;
-      let icon ok = false
+      let iconOk = false
       try { 
-        (await fetch(iconUrl, { method: 'HEAD' })).ok;
+        iconOk = (await fetch(iconUrl, { method: 'HEAD' })).ok;
       } catch { }
       
       const tags = repo.topics || []).map((t) => {
