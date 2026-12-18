@@ -26,9 +26,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/fetch-repos.js
 
-      - name: Commit and push if changed
+      - name: Commit and push/Deploy pages if changed 
         run: |
           git config --local user.email "github-actions[bot]@github.com"
           git config --local user.name "github-actions[bot]"
           git add public/data/repos.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update portfolio repos" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update portfolio repos" && git push && gh workflow run static.yml)
