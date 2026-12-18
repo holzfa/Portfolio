@@ -1,16 +1,5 @@
 [
   {
-    "name": "Cui",
-    "icon": "https://raw.githubusercontent.com/holzfa/Cui/main/assets/icon.svg",
-    "description": "The official console ui for the bloom compiler",
-    "url": "https://github.com/holzfa/Cui",
-    "license_name": null,
-    "license_url": null,
-    "lang": "Kotlin",
-    "tags": [],
-    "page": ""
-  },
-  {
     "name": "Bloom",
     "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
     "description": "The official compiler for the Vura programming language.",
@@ -26,6 +15,17 @@
       "Vura"
     ],
     "page": "https://holzfa.github.io/Vura-Docs/"
+  },
+  {
+    "name": "Cui",
+    "icon": "https://raw.githubusercontent.com/holzfa/Cui/main/assets/icon.svg",
+    "description": "The official console ui for the bloom compiler",
+    "url": "https://github.com/holzfa/Cui",
+    "license_name": null,
+    "license_url": null,
+    "lang": "Kotlin",
+    "tags": [],
+    "page": ""
   },
   {
     "name": "Vura",
