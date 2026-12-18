@@ -299,6 +299,26 @@ div.content { padding: 0px 16px; }
   color: #f4f4f5;
   margin: 0;
 }
+.project-lang {
+    background-color: #303233;
+
+    padding: 6px 8px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: fit-content;
+    margin-left: auto;
+
+    text-decoration: none;
+    font-size: 0.8rem;
+    cursor: default;
+    color: #3a7fee;
+
+    border: none;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    border-color: #3a7fee;
+}
 .project-description {
   font-size: 0.95rem;
   color: #9ea4b0;

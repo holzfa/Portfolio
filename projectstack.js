@@ -1,50 +1,39 @@
-const projectStack = [
-  {
-    title: "Vura",
-    icon: "https://raw.githubusercontent.com/holzfa/Vura/refs/heads/main/assets/vura.svg",
-    badges: ["Kotlin", "Compiler", "Backend"],
-    description: "Eine strikte und kompilierte Programmiersprache, die Performance mit intuitivem Syntax kombiniert.",
-    url: "https://github.com/holzfa/Vura"
-  },
-  {
-    title: "Cui",
-    icon: "https://raw.githubusercontent.com/holzfa/Cui/refs/heads/main/assets/cui.svg",
-    badges: ["Kotlin", "Tui", "Cli"],
-    description: "Der einfache weg um eine Terminal UI zu erstellen.",
-    url: "https://github.com/holzfa/Cui"
-  }
-  // {
-  //   title: "",
-  //   icon: "",
-  //   badges: [],
-  //   description: "",
-  //   url: ""
-  // }
-];
-const projectStackContainer = document.getElementById("project-stack");
-projectStackContainer.innerHTML = projectStack.map(item => `
-  <div class="project-card">
-      <div class="project-card-header">
-        <img src="${item.icon}" alt="${item.title}" class="project-title-icon" />
-        <h3 class="project-card-title">${item.title}</h3>
-      </div>
+async function run() {
+  const projectsRes = await fetch("public/data/repos.json")
+  if (!projectsRes.ok) return
+  const projectStack = await projectsRes.json()
+  console.log(projectStack)
 
-      <p class="project-description">${item.description}</p>
-
-      <div class="project-card-footer">
-        <div class="badge-grid">
-          ${item.badges.map(badge => `<span class="badge">${badge}</span>`).join("")}
+  const projectStackContainer = document.getElementById("project-stack");
+  projectStackContainer.innerHTML = projectStack.map(item => `
+    <div class="project-card">
+        <div class="project-card-header">
+          <img src="${item.icon ?? "assets/project-default.svg"}" alt="${item.name}" class="project-title-icon" />
+          <h3 class="project-card-title">${item.name}</h3>
+          ${item.lang != null ? `<span class=\"project-lang\">${item.lang}</span>` : ""}
         </div>
-        ${item.url ? `
-          <a href="${item.url}" target="_blank" class="project-link-btn" aria-label="Open ${item.title}">
-            <span class="symbol important">open_in_new</span>
-          </a>
-        ` : ''}
-      </div>
-    </div>
-`).join("");
 
-const projectFooterContainer = document.getElementById("project-footer");
-projectFooterContainer.innerHTML = projectStack.map(item => `
-  <a href="${item.url}" class="footer-link">${item.title}</a>
-`).join("");
+        <p class="project-description">${item.description}</p>
+
+        <div class="project-card-footer">
+          <div class="badge-grid">
+            ${item.tags.map(tag => `<span class="badge">${tag}</span>`).join("")}
+          </div>
+          ${item.url ? `
+            <a href="${item.url}" target="_blank" class="project-link-btn" aria-label="Open ${item.name}">
+              <span class="symbol important">open_in_new</span>
+            </a>
+          ` : ''}
+        </div>
+      </div>
+  `).join("");
+
+  const projectFooterContainer = document.getElementById("project-footer");
+  projectFooterContainer.innerHTML = projectStack.map(item => `
+    <a href="${item.url}" class="footer-link">${item.name}</a>
+  `).join("");
+}
+
+run().catch(ex => {
+  console.error(ex)
+})
