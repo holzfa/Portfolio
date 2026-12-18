@@ -44,6 +44,17 @@
     "page": "https://holzfa.github.io/Vura-Docs/"
   },
   {
+    "name": "Animetail",
+    "icon": null,
+    "description": "Official fork of Aniyomi",
+    "url": "https://github.com/holzfa/Animetail",
+    "license_name": "Apache License 2.0",
+    "license_url": "https://choosealicense.com/licenses/apache-2.0",
+    "lang": null,
+    "tags": [],
+    "page": "https://aniyomi.org"
+  },
+  {
     "name": "Vura-Intellij",
     "icon": null,
     "description": "The official IntelIj plugin for the Vura language.",
