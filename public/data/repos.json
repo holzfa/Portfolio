@@ -1,36 +1,37 @@
 [
   {
-    "name": "Bloom",
-    "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
-    "description": "The official compiler for the Vura programming language.",
-    "url": "https://github.com/holzfa/Bloom",
+    "name": "Clui",
+    "icon": "https://raw.githubusercontent.com/holzfa/Clui/master/assets/icon.svg",
+    "description": "A kotlin terminal/console ui library with parsing capabilities. The one stop for your CLI.",
+    "url": "https://github.com/holzfa/Clui",
+    "license_name": null,
+    "license_url": null,
+    "lang": "Batchfile",
+    "tags": [
+      "Argument Parser",
+      "Terminal",
+      "Tui"
+    ],
+    "page": ""
+  },
+  {
+    "name": "Vura-Jbr",
+    "icon": null,
+    "description": "The official Jetbrains IDE plugin to support the Vura programming language.",
+    "url": "https://github.com/holzfa/Vura-Jbr",
     "license_name": "The Unlicense",
     "license_url": "https://choosealicense.com/licenses/unlicense",
     "lang": "Kotlin",
     "tags": [
-      "Compiler",
-      "Kotlin",
-      "Programming Language",
-      "Project",
+      "Jetbrains Plugin",
       "Vura"
     ],
-    "page": "https://holzfa.github.io/Vura-Docs/"
-  },
-  {
-    "name": "Cui",
-    "icon": "https://raw.githubusercontent.com/holzfa/Cui/main/assets/icon.svg",
-    "description": "The official console ui for the bloom compiler",
-    "url": "https://github.com/holzfa/Cui",
-    "license_name": null,
-    "license_url": null,
-    "lang": "Kotlin",
-    "tags": [],
     "page": ""
   },
   {
     "name": "Vura",
     "icon": "https://raw.githubusercontent.com/holzfa/Vura/main/assets/icon.svg",
-    "description": "The official repo for the Vura programming language with examples.",
+    "description": "All about the Vura programming lanugage.",
     "url": "https://github.com/holzfa/Vura",
     "license_name": "The Unlicense",
     "license_url": "https://choosealicense.com/licenses/unlicense",
@@ -38,20 +39,23 @@
     "tags": [
       "Examples",
       "Programming Language",
-      "Project",
       "Vura"
     ],
     "page": "https://holzfa.github.io/Vura-Docs/"
   },
   {
-    "name": "Vura-Intellij",
-    "icon": null,
-    "description": "The official IntelIj plugin for the Vura language.",
-    "url": "https://github.com/holzfa/Vura-Intellij",
+    "name": "Bloom",
+    "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
+    "description": "The official compiler implementation for the Vura programming language.",
+    "url": "https://github.com/holzfa/Bloom",
     "license_name": "The Unlicense",
     "license_url": "https://choosealicense.com/licenses/unlicense",
     "lang": "Kotlin",
-    "tags": [],
-    "page": null
+    "tags": [
+      "Compiler",
+      "Kotlin",
+      "Vura"
+    ],
+    "page": "https://holzfa.github.io/Vura-Docs/"
   }
 ]
