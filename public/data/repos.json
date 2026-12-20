@@ -6,7 +6,7 @@
     "url": "https://github.com/holzfa/Clui",
     "license_name": null,
     "license_url": null,
-    "lang": "Batchfile",
+    "lang": "Kotlin",
     "tags": [
       "Argument Parser",
       "Terminal",
