@@ -1,5 +1,20 @@
 [
   {
+    "name": "Bloom",
+    "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
+    "description": "The official compiler implementation for the Vura programming language.",
+    "url": "https://github.com/holzfa/Bloom",
+    "license_name": "The Unlicense",
+    "license_url": "https://choosealicense.com/licenses/unlicense",
+    "lang": "Kotlin",
+    "tags": [
+      "Compiler",
+      "Kotlin",
+      "Vura"
+    ],
+    "page": "https://holzfa.github.io/Vura-Docs/"
+  },
+  {
     "name": "Clui",
     "icon": "https://raw.githubusercontent.com/holzfa/Clui/master/assets/icon.svg",
     "description": "A kotlin terminal/console ui library with parsing capabilities. The one stop for your CLI.",
@@ -39,21 +54,6 @@
     "tags": [
       "Examples",
       "Programming Language",
-      "Vura"
-    ],
-    "page": "https://holzfa.github.io/Vura-Docs/"
-  },
-  {
-    "name": "Bloom",
-    "icon": "https://raw.githubusercontent.com/holzfa/Bloom/master/assets/icon.svg",
-    "description": "The official compiler implementation for the Vura programming language.",
-    "url": "https://github.com/holzfa/Bloom",
-    "license_name": "The Unlicense",
-    "license_url": "https://choosealicense.com/licenses/unlicense",
-    "lang": "Kotlin",
-    "tags": [
-      "Compiler",
-      "Kotlin",
       "Vura"
     ],
     "page": "https://holzfa.github.io/Vura-Docs/"
